@@ -1,0 +1,49 @@
+import './globals.css'
+import { Inter } from 'next/font/google'
+
+const inter = Inter({ subsets: ['latin'] })
+
+export const metadata = {
+  title: 'MindForge Lab - Train Your Mind Like a Weapon',
+  description: 'The science-based mental training system for coders, creators, and high-performers. Stop overthinking. Start executing.',
+  keywords: 'meditation, mental training, focus, discipline, high-performance, productivity, mindfulness, mental strength',
+  authors: [{ name: 'MindForge Lab' }],
+  viewport: 'width=device-width, initial-scale=1',
+  themeColor: '#000000',
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://mindforgelab.com',
+    siteName: 'MindForge Lab',
+    title: 'MindForge Lab - Train Your Mind Like a Weapon',
+    description: 'The science-based mental training system for coders, creators, and high-performers.',
+    images: [
+      {
+        url: '/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'MindForge Lab',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MindForge Lab - Train Your Mind Like a Weapon',
+    description: 'The science-based mental training system for coders, creators, and high-performers.',
+    images: ['/og-image.jpg'],
+  },
+}
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" className="scroll-smooth">
+      <head>
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+      </head>
+      <body className={`${inter.className} antialiased`}>
+        {children}
+      </body>
+    </html>
+  )
+}
